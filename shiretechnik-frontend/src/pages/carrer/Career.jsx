@@ -8,11 +8,15 @@ import {
   Cpu,
   ArrowUpRight,
   ChevronRight,
+  Eye,
+  FileText,
 } from "lucide-react";
-
+import electroMEcanicalEngineerJD from "../../assets/pdf/jd/SSPL_Electro-Mechanical Engineer_Job_Description.pdf";
 import logo from "../../assets/images/logo/logofull.webp";
 import SEO from "../../seo/SEO";
 import { seoPages } from "../../seo/seoConfig";
+import PdfViewerModal from "../../feactures/pdfViewer/PdfViewerModal";
+
 const careers = [
   {
     icon: Cog,
@@ -26,6 +30,7 @@ const careers = [
       "Design for Reliability",
       "Verification & Validation",
     ],
+    pdfUrl: electroMEcanicalEngineerJD,
   },
   {
     icon: Flame,
@@ -33,6 +38,7 @@ const careers = [
     description:
       "Develop HVAC airflow solutions, smoke management studies, thermal simulations, and fire safety engineering systems.",
     skills: ["HVAC", "Fire Safety", "Thermal Analysis", "Smoke Simulation"],
+    // pdfUrl: hvacFireSafetyJD, // add when available
   },
   {
     icon: Cpu,
@@ -45,15 +51,29 @@ const careers = [
       "Heat Transfer",
       "Thermal Management",
     ],
+    // pdfUrl: electronicCoolingJD, // add when available
   },
 ];
 
 const Careers = () => {
   const navigate = useNavigate();
+  const [selectedJob, setSelectedJob] = useState(null);
+
+  const handleCloseModal = () => {
+    setSelectedJob(null);
+    document.body.style.overflow = "";
+  };
+
+  const handleOpenPdf = (career) => {
+    if (!career.pdfUrl) return;
+    setSelectedJob(career);
+    document.body.style.overflow = "hidden";
+  };
 
   return (
     <main className="overflow-hidden bg-[#05080d] text-white">
       <SEO {...seoPages.Careers} />
+
       {/* ── HERO ── */}
       <section className="relative py-14 md:py-24 lg:py-32">
         <div
@@ -67,7 +87,6 @@ const Careers = () => {
         <div className="pointer-events-none absolute left-1/2 top-1/3 h-[600px] w-[600px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-cyan-400/[0.04] blur-[160px]" />
 
         <div className="relative mx-auto max-w-[1400px] px-5 sm:px-6 md:px-10">
-
           {/* Breadcrumb */}
           <motion.nav
             initial={{ opacity: 0, y: 14 }}
@@ -127,7 +146,6 @@ const Careers = () => {
       {/* ── CAREER DOMAINS ── */}
       <section className="border-y border-white/[0.06] bg-[#071019] py-16 md:py-24 lg:py-28">
         <div className="mx-auto max-w-[1400px] px-5 sm:px-6 md:px-10">
-
           <motion.div
             initial={{ opacity: 0, y: 18 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -183,13 +201,28 @@ const Careers = () => {
                     ))}
                   </div>
 
-                  {/* Footer */}
-                  <div className="mt-6 flex items-center gap-2 border-t border-white/[0.06] pt-4 text-xs text-cyan-400 transition-all duration-300 group-hover:gap-3">
-                    <span>Apply Below</span>
-                    <ArrowUpRight
-                      size={14}
-                      className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-                    />
+                  {/* Footer — PDF view logic */}
+                  <div className="mt-6 border-t border-white/[0.06] pt-4">
+                    {career.pdfUrl ? (
+                      <button
+                        onClick={() => handleOpenPdf(career)}
+                        className="flex w-full items-center justify-between text-xs font-medium text-cyan-400 transition-all duration-300 group-hover:gap-1"
+                      >
+                        <span className="flex items-center gap-2">
+                          <Eye size={14} />
+                          View Job Description
+                        </span>
+                        <ArrowUpRight
+                          size={14}
+                          className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                        />
+                      </button>
+                    ) : (
+                      <span className="flex items-center gap-2 text-xs text-slate-600">
+                        <FileText size={14} />
+                        JD Coming Soon — Apply Below
+                      </span>
+                    )}
                   </div>
                 </motion.div>
               );
@@ -201,10 +234,8 @@ const Careers = () => {
       {/* ── APPLY SECTION ── */}
       <section className="py-16 md:py-24 lg:py-28">
         <div className="mx-auto max-w-[1400px] px-5 sm:px-6 md:px-10">
-
           <div className="grid gap-10 lg:grid-cols-[0.6fr_1.4fr] lg:gap-16 xl:gap-20">
-
-            {/* LEFT — logo */}
+            {/* LEFT — logo (50% reduced) */}
             <motion.div
               initial={{ opacity: 0, x: -24 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -212,7 +243,7 @@ const Careers = () => {
               transition={{ duration: 0.6 }}
               className="flex items-center justify-center lg:items-start"
             >
-              <div className="group relative w-full max-w-[280px] overflow-hidden rounded-2xl border border-white/10 bg-[#0d1117] p-8 sm:max-w-xs sm:rounded-3xl lg:max-w-full lg:p-10">
+              <div className="group relative w-full max-w-[140px] overflow-hidden rounded-2xl border border-white/10 bg-[#0d1117] p-4 sm:max-w-[160px] sm:rounded-2xl lg:max-w-[180px] lg:p-5">
                 <img
                   src={logo}
                   alt="Shiretechnik"
@@ -273,7 +304,6 @@ const Careers = () => {
                 </button>
               </div>
 
-              {/* Disclaimer */}
               <p className="mt-6 text-[11px] leading-5 text-slate-600">
                 Only shortlisted candidates will be contacted. We appreciate
                 your interest in Shiretechnik.
@@ -283,7 +313,15 @@ const Careers = () => {
         </div>
       </section>
 
-
+      {/* ── PDF VIEWER MODAL ── */}
+      {selectedJob && (
+        <PdfViewerModal
+          isOpen={true}
+          onClose={handleCloseModal}
+          pdfUrl={selectedJob.pdfUrl}
+          title={selectedJob.title}
+        />
+      )}
     </main>
   );
 };
