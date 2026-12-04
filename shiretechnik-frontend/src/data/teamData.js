@@ -53,7 +53,7 @@ export const teamData = [
     name: "Mr. Nellaiappan Sivanpandian",
     designation: "Lead -Thermal Solutions",
     image: nelliappan,
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/nellaiappan-sivanpandian-ab99087/",
     desc: "Mr. Nellaiappan Sivanpandian is a senior engineering professional with more than 30 yearsof industry experience across thermal-mechanical engineering, battery and inverter thermal management, structural and seismic compliance, and UL 9540A thermal runaway safety. He has contributed to engineering programs withEnphase Energy, Schneider Electric, Dell, C-DOT and ISRO, covering product design, certification, cross-functionaltechnical leadership and laboratory infrastructure development across energy storage, renewable energy, enterprisecomputing, telecommunications and aerospace. His expertise includes CFD-based thermal simulation, firepropagation mitigation, FEA structural analysis, DFMEA and HALT/reliability engineering.",
   }
 ];
