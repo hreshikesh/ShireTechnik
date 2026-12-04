@@ -62,7 +62,7 @@ export const teamData = [
     name: "Ms. Gowthami",
     designation: "Application Engineer",
     image: gauthami,
-    linkedin: "https://www.linkedin.com/in/pradeep-reddy-883b6715b/",
+    linkedin: "",
     desc: "Electronics and Communication Engineering graduate with technical knowledge of Signal Integrity (SI) and Power Integrity (PI) analysis. Familiar with high-speed PCB design concepts, signal performance evaluation, power distribution networks, and electronic system analysis. Possess a strong foundation in electronics engineering, analytical thinking, and problem-solving skills, with a keen interest in developing expertise in advanced electronic design and simulation technologies.",
   },
 ];
