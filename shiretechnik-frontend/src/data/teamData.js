@@ -1,6 +1,6 @@
 import debasisImage from "../assets/images/about/debasis.webp";
 import shankarImage from "../assets/images/about/shankar.webp";
-import man from "../assets/images/about/man.webp";
+import gauthami from "../assets/images/about/gouthami.png";
 import sandeep from "../assets/images/about/sandeep.webp";
 import pradeep from "../assets/images/about/pradeep.webp";
 import nelliappan from "../assets/images/about/nelliappan.webp";
@@ -56,6 +56,14 @@ export const teamData = [
     image: pradeep,
     linkedin: "https://www.linkedin.com/in/pradeep-reddy-883b6715b/",
     desc: "Pradeep Kunta is a dedicated and skilled Service Engineer with expertise in installation, maintenance, and troubleshooting of technical systems and equipment. He plays a key role in ensuring smooth operations and customer satisfaction through timely and efficient service support. Responsibilities include: Installing and configuring equipment or software systems, Diagnosing and resolving technical issues, Performing routine maintenance and inspections, Providing on-site and remote technical support, Coordinating with clients to understand and resolve service requirements, Ensuring minimal downtime and high system performance."
+  },
+    {
+    id: 8,
+    name: "Ms. Gowthami",
+    designation: "Application Engineer",
+    image: gauthami,
+    linkedin: "https://www.linkedin.com/in/pradeep-reddy-883b6715b/",
+    desc: "Electronics and Communication Engineering graduate with technical knowledge of Signal Integrity (SI) and Power Integrity (PI) analysis. Familiar with high-speed PCB design concepts, signal performance evaluation, power distribution networks, and electronic system analysis. Possess a strong foundation in electronics engineering, analytical thinking, and problem-solving skills, with a keen interest in developing expertise in advanced electronic design and simulation technologies.",
   },
 ];
 
