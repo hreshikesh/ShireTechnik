@@ -2,7 +2,7 @@ import debasisImage from "../assets/images/about/debasis.webp";
 import shankarImage from "../assets/images/about/shankar.webp";
 import man from "../assets/images/about/man.webp";
 import sandeep from "../assets/images/about/sandeep.webp";
-import pranjal from "../assets/images/about/pranjal.webp";
+import pradeep from "../assets/images/about/pradeep.webp";
 import nelliappan from "../assets/images/about/nelliappan.webp";
 import archan from "../assets/images/about/archan.webp";
 import sarang from "../assets/images/about/sarang.webp";
@@ -40,14 +40,7 @@ export const teamData = [
     linkedin: "https://www.linkedin.com/in/sandeep-nandi-06409310/",
     desc: "Sandeep has more than twelve years of professional experience in CAE Software development domain and hardware product engineering in private sectors. He was the part of FloTHERM development team and also has worked for Dassault Systems, ESI etc. He holds Master’s and Bachelor’s degrees in Mechanical Engineering from Indian Institute of Technology (IIT), Kharagpur. He has deep expertise in CFD simulation tools. He is also co-founder of SANDEBTech Pvt. Ltd. Track Record – Dassault Systems, ESI, Flomerics India Pvt Ltd sportskeeda.com, policymantra.com."
   },
-  {
-    id: 5,
-    name: "Mr.Pranjal Mishra",
-    designation: "CAE Engineer",
-    image: pranjal,
-    linkedin: "https://www.linkedin.com/in/pranjal-m11/",
-    desc: "Pranjal Mishra is a skilled Computer-Aided Engineering (CAE) Engineer specializing in simulation, analysis, and optimization of engineering designs using advanced computational tools. As a CAE Engineer, he focuses on: Performing finite element analysis (FEA) and simulations, Analyzing structural, thermal, and fluid behavior of components, Improving product design through virtual testing, Reducing development cost and time by minimizing physical prototypes, Collaborating with design and manufacturing teams."
-  },
+ 
   {
     id: 6,
     name: "Mr. Nellaiappan Sivanpandian",
@@ -55,7 +48,15 @@ export const teamData = [
     image: nelliappan,
     linkedin: "https://www.linkedin.com/in/nellaiappan-sivanpandian-ab99087/",
     desc: "Mr. Nellaiappan Sivanpandian is a senior engineering professional with more than 30 yearsof industry experience across thermal-mechanical engineering, battery and inverter thermal management, structural and seismic compliance, and UL 9540A thermal runaway safety. He has contributed to engineering programs withEnphase Energy, Schneider Electric, Dell, C-DOT and ISRO, covering product design, certification, cross-functionaltechnical leadership and laboratory infrastructure development across energy storage, renewable energy, enterprisecomputing, telecommunications and aerospace. His expertise includes CFD-based thermal simulation, firepropagation mitigation, FEA structural analysis, DFMEA and HALT/reliability engineering.",
-  }
+  },
+    {
+    id: 7,
+    name: "Mr.Pradeep Kunta",
+    designation: "Service Engineer",
+    image: pradeep,
+    linkedin: "https://www.linkedin.com/in/pradeep-reddy-883b6715b/",
+    desc: "Pradeep Kunta is a dedicated and skilled Service Engineer with expertise in installation, maintenance, and troubleshooting of technical systems and equipment. He plays a key role in ensuring smooth operations and customer satisfaction through timely and efficient service support. Responsibilities include: Installing and configuring equipment or software systems, Diagnosing and resolving technical issues, Performing routine maintenance and inspections, Providing on-site and remote technical support, Coordinating with clients to understand and resolve service requirements, Ensuring minimal downtime and high system performance."
+  },
 ];
 
 export const advisor=[
