@@ -3,7 +3,7 @@ import shankarImage from "../assets/images/about/shankar.webp";
 import man from "../assets/images/about/man.webp";
 import sandeep from "../assets/images/about/sandeep.webp";
 import pranjal from "../assets/images/about/pranjal.webp";
-import pradeep from "../assets/images/about/pradeep.webp";
+import nelliappan from "../assets/images/about/nelliappan.webp";
 import archan from "../assets/images/about/archan.webp";
 import sarang from "../assets/images/about/sarang.webp";
 
@@ -50,13 +50,12 @@ export const teamData = [
   },
   {
     id: 6,
-    name: "Mr.Pradeep Kunta",
-    designation: "Service Engineer",
-    image: pradeep,
-    linkedin: "https://www.linkedin.com/in/pradeep-reddy-883b6715b/",
-    desc: "Pradeep Kunta is a dedicated and skilled Service Engineer with expertise in installation, maintenance, and troubleshooting of technical systems and equipment. He plays a key role in ensuring smooth operations and customer satisfaction through timely and efficient service support. Responsibilities include: Installing and configuring equipment or software systems, Diagnosing and resolving technical issues, Performing routine maintenance and inspections, Providing on-site and remote technical support, Coordinating with clients to understand and resolve service requirements, Ensuring minimal downtime and high system performance."
-  },
- 
+    name: "Mr. Nellaiappan Sivanpandian",
+    designation: "Lead -Thermal Solutions",
+    image: nelliappan,
+    linkedin: "",
+    desc: "Mr. Nellaiappan Sivanpandian is a senior engineering professional with more than 30 yearsof industry experience across thermal-mechanical engineering, battery and inverter thermal management, structural and seismic compliance, and UL 9540A thermal runaway safety. He has contributed to engineering programs withEnphase Energy, Schneider Electric, Dell, C-DOT and ISRO, covering product design, certification, cross-functionaltechnical leadership and laboratory infrastructure development across energy storage, renewable energy, enterprisecomputing, telecommunications and aerospace. His expertise includes CFD-based thermal simulation, firepropagation mitigation, FEA structural analysis, DFMEA and HALT/reliability engineering.",
+  }
 ];
 
 export const advisor=[
